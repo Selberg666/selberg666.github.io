@@ -2,7 +2,7 @@
   "ro": {
     "locale": "ro_RO",
     "title": "AutoContract — Contracte auto, de la acte la PDF",
-    "description": "Contracte auto România ITL 054 și 11 țări, OCR local, ghid gratuit pentru acte și export PDF prin Single, Personal sau Pro.",
+    "description": "AutoContract pentru Android: contracte auto ITL 054 și internaționale, OCR local și ghid gratuit cu programări, notificări și taxe de înmatriculare.",
     "skip": "Sari la conținut",
     "homeLabel": "AutoContract — Acasă",
     "navLabel": "Navigare principală",
@@ -34,13 +34,13 @@
       "accent": "Drum liber.",
       "lead": "Citești actele pe telefon, verifici datele și pregătești contractul pentru România sau una dintre cele 11 țări. Cu un ghid gratuit pentru actele de înmatriculare și accesul potrivit fiecărei tranzacții.",
       "primary": "Participă la testare",
-      "secondary": "Descoperă funcțiile",
+      "secondary": "Programări și taxe auto",
       "access": "Instalarea necesită un cont Google autorizat și înscrierea în programul de testare.",
       "sideLabel": "ROMÂNIA + 11 ȚĂRI",
       "sideTitle": "Un drum. Mai multe destinații.",
       "sideText": "Contracte românești și internaționale, în aceeași aplicație.",
       "promoAlt": "AutoContract 1.23.0: ecranul Acasă și ghidul gratuit pentru acte auto",
-      "promoLabel": "INTERFAȚA ACTUALĂ",
+      "promoLabel": "ECRANE DIN VERSIUNEA 1.23.0",
       "promoCaption": "Prezentare cu ecrane reale AutoContract 1.23.0. Funcțiile de arhivare și Google Drive necesită Pro; documentul final se deblochează separat.",
       "facts": [
         [
@@ -57,6 +57,18 @@
         ]
       ],
       "image": "/assets/promo-current.jpg"
+    },
+    "appointments": {
+      "eyebrow": "GHID GRATUIT DE ÎNMATRICULARE",
+      "title": "Programări și taxe auto",
+      "intro": "Din Acasă, deschide „Acte auto necesare înmatriculării” și alege „Programări și taxe”.",
+      "bookingTitle": "Fă o programare",
+      "booking": "Deschizi portalul RAR sau DGPCI. În DGPCI alegi județul și serviciul pentru numere roșii, transcriere sau înmatriculare.",
+      "reminderTitle": "Păstrează confirmarea",
+      "reminder": "Notezi programarea pe telefon, atașezi o poză sau un PDF de până la 20 MB și poți activa o notificare cu o zi înainte.",
+      "feesTitle": "Plătește taxele online",
+      "fees": "Deschizi portalurile oficiale DGPCI și Ghișeul.ro pentru taxele de certificat de înmatriculare, autorizație provizorie și plăcuțe.",
+      "availability": "Funcția este inclusă în AutoContract 1.23.6 (91). Instalează actualizarea când apare în Google Play pentru contul tău de tester Alpha."
     },
     "workflow": {
       "eyebrow": "DE LA PRIMA FOTOGRAFIE LA ULTIMA VERIFICARE",
@@ -363,7 +375,7 @@
       "privacy": "Confidențialitate",
       "terms": "Termeni de utilizare",
       "contact": "Contact",
-      "version": "Prezentare actualizată pentru 1.23.0 (85)",
+      "version": "Prezentarea include noutățile din 1.23.6 (91)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Înapoi sus"
     },
@@ -408,7 +420,7 @@
   "en": {
     "locale": "en_GB",
     "title": "AutoContract — Vehicle sale contracts, from documents to PDF",
-    "description": "Romanian ITL 054 and 11-country vehicle agreements, on-device OCR, a free registration checklist and PDF export with Single, Personal or Pro.",
+    "description": "AutoContract for Android: Romanian ITL 054 and international vehicle agreements, on-device OCR and a free guide for registration appointments, reminders and fees.",
     "skip": "Skip to content",
     "homeLabel": "AutoContract — Home",
     "navLabel": "Main navigation",
@@ -440,13 +452,13 @@
       "accent": "The road ahead.",
       "lead": "Read documents on your phone, review the details and prepare an agreement for Romania or one of 11 countries. With a free Romanian registration checklist and access that fits your needs.",
       "primary": "Join the test programme",
-      "secondary": "Explore the features",
+      "secondary": "Appointments and fees",
       "access": "Installation requires an authorised Google account and enrolment in the testing programme.",
       "sideLabel": "ROMANIA + 11 COUNTRIES",
       "sideTitle": "One journey. More destinations.",
       "sideText": "Romanian and international contracts, in the same app.",
       "promoAlt": "AutoContract 1.23.0: Home and the free vehicle registration checklist",
-      "promoLabel": "CURRENT APP INTERFACE",
+      "promoLabel": "SCREENSHOTS FROM VERSION 1.23.0",
       "promoCaption": "A presentation using real AutoContract 1.23.0 screens. Archive and Google Drive features require Pro; final documents require paid access.",
       "facts": [
         [
@@ -463,6 +475,18 @@
         ]
       ],
       "image": "/assets/promo-current-en.jpg"
+    },
+    "appointments": {
+      "eyebrow": "FREE VEHICLE REGISTRATION GUIDE",
+      "title": "Appointments and vehicle fees",
+      "intro": "From Home, open “Documents needed to register a vehicle” and choose “Appointments and fees”.",
+      "bookingTitle": "Book an appointment",
+      "booking": "Open the official RAR or DGPCI booking portal. In DGPCI, select your county and the service for temporary plates, ownership transfer or vehicle registration.",
+      "reminderTitle": "Keep the confirmation",
+      "reminder": "Save the appointment on your phone, attach a photo or PDF up to 20 MB and turn on an optional reminder for the day before.",
+      "feesTitle": "Pay fees online",
+      "fees": "Open the official DGPCI and Ghișeul.ro portals to pay for registration certificates, temporary permits and plates.",
+      "availability": "This feature is included in AutoContract 1.23.6 (91). Install the update when it appears in Google Play for your Alpha tester account."
     },
     "workflow": {
       "eyebrow": "FROM THE FIRST PHOTO TO THE FINAL CHECK",
@@ -769,7 +793,7 @@
       "privacy": "Privacy",
       "terms": "Terms of use",
       "contact": "Contact",
-      "version": "Updated for version 1.23.0 (85)",
+      "version": "Includes what's new in 1.23.6 (91)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Back to top"
     },
