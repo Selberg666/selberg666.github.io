@@ -2,7 +2,7 @@
   "ro": {
     "locale": "ro_RO",
     "title": "AutoContract — Contracte auto, de la acte la PDF",
-    "description": "AutoContract pentru Android: contracte auto ITL 054 și internaționale, OCR local și ghid gratuit cu programări, notificări și taxe de înmatriculare.",
+    "description": "AutoContract pentru Android. Contracte auto ITL 054 și internaționale, OCR local, ghid gratuit de înmatriculare și mementouri pentru RCA, ITP și rovinietă.",
     "skip": "Sari la conținut",
     "homeLabel": "AutoContract — Acasă",
     "navLabel": "Navigare principală",
@@ -34,7 +34,7 @@
       "accent": "Drum liber.",
       "lead": "Citești actele pe telefon, verifici datele și pregătești contractul pentru România sau una dintre cele 11 țări. Cu un ghid gratuit pentru actele de înmatriculare și accesul potrivit fiecărei tranzacții.",
       "primary": "Participă la testare",
-      "secondary": "Programări și taxe auto",
+      "secondary": "Verificări și mementouri",
       "access": "Instalarea necesită un cont Google autorizat și înscrierea în programul de testare.",
       "sideLabel": "ROMÂNIA + 11 ȚĂRI",
       "sideTitle": "Un drum. Mai multe destinații.",
@@ -57,6 +57,17 @@
         ]
       ],
       "image": "/assets/promo-current.jpg"
+    },
+    "vehicleTools": {
+      "title": "Cumperi o mașină?",
+      "intro": "Din Acasă, deschide „Cumperi o mașină?” ca să găsești verificările, asistentul și mementourile. Poți deschide „RCA, ITP și rovinietă” și direct din Acasă.",
+      "checksTitle": "Verifică vehiculul",
+      "checks": "Compari VIN-ul cu actele și parcurgi lista de verificări înainte de cumpărare. Consulți RCA în AIDA și ITP sau Auto-Pass în portalurile RAR. Marchezi în aplicație ce ai verificat.",
+      "journeyTitle": "Asistentul tranzacției auto",
+      "journey": "Alegi dacă vei cumpăra sau vinde și urmărești pașii potriviți situației tale. Deschizi fluxul de contract sau lista de acte din ghid, adaugi programări și marchezi manual progresul.",
+      "remindersTitle": "RCA, ITP și rovinietă",
+      "reminders": "Notezi pe telefon datele de expirare pentru fiecare vehicul și poți seta notificări cu 30 sau 7 zile înainte, cu o zi înainte ori în ziua expirării. Pentru verificarea rovinietei, deschizi portalul CNAIR.",
+      "availability": "Funcțiile sunt gratuite începând cu AutoContract 1.23.7. Instalează actualizarea când apare în Google Play pentru contul tău de tester."
     },
     "appointments": {
       "eyebrow": "GHID GRATUIT DE ÎNMATRICULARE",
@@ -375,7 +386,7 @@
       "privacy": "Confidențialitate",
       "terms": "Termeni de utilizare",
       "contact": "Contact",
-      "version": "Prezentarea include noutățile din 1.23.6 (91)",
+      "version": "Prezentarea include noutățile din 1.23.7 (92)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Înapoi sus"
     },
@@ -420,7 +431,7 @@
   "en": {
     "locale": "en_GB",
     "title": "AutoContract — Vehicle sale contracts, from documents to PDF",
-    "description": "AutoContract for Android: Romanian ITL 054 and international vehicle agreements, on-device OCR and a free guide for registration appointments, reminders and fees.",
+    "description": "AutoContract for Android. Romanian ITL 054 and international vehicle agreements, on-device OCR, a free registration guide and RCA, ITP and road vignette reminders.",
     "skip": "Skip to content",
     "homeLabel": "AutoContract — Home",
     "navLabel": "Main navigation",
@@ -452,7 +463,7 @@
       "accent": "The road ahead.",
       "lead": "Read documents on your phone, review the details and prepare an agreement for Romania or one of 11 countries. With a free Romanian registration checklist and access that fits your needs.",
       "primary": "Join the test programme",
-      "secondary": "Appointments and fees",
+      "secondary": "Vehicle checks and reminders",
       "access": "Installation requires an authorised Google account and enrolment in the testing programme.",
       "sideLabel": "ROMANIA + 11 COUNTRIES",
       "sideTitle": "One journey. More destinations.",
@@ -475,6 +486,17 @@
         ]
       ],
       "image": "/assets/promo-current-en.jpg"
+    },
+    "vehicleTools": {
+      "title": "Buying a vehicle?",
+      "intro": "From Home, open “Buying a vehicle?” to find checks, the transaction assistant and reminders. You can also open “RCA, ITP and road vignette” directly from Home.",
+      "checksTitle": "Check the vehicle",
+      "checks": "Compare the VIN with the documents and use the pre-purchase checklist. Check RCA insurance on AIDA and consult RAR for ITP and Auto-Pass. Mark the checks you have completed in the app.",
+      "journeyTitle": "Vehicle transaction assistant",
+      "journey": "Choose whether you are buying or selling and follow the steps that match your situation. Open the contract workflow or the relevant document checklist, add appointments and mark your progress manually.",
+      "remindersTitle": "RCA, ITP and road vignette",
+      "reminders": "Record expiry dates on your phone for each vehicle and set reminders 30 days, 7 days or 1 day ahead, or on the expiry date. Open the CNAIR portal to check a road vignette.",
+      "availability": "These features are free from AutoContract 1.23.7. Install the update when it appears in Google Play for your tester account."
     },
     "appointments": {
       "eyebrow": "FREE VEHICLE REGISTRATION GUIDE",
@@ -793,7 +815,7 @@
       "privacy": "Privacy",
       "terms": "Terms of use",
       "contact": "Contact",
-      "version": "Includes what's new in 1.23.6 (91)",
+      "version": "Includes what's new in 1.23.7 (92)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Back to top"
     },
