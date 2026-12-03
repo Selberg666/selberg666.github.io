@@ -79,8 +79,7 @@ h1 > span, h2 > span { color: var(--mint); }
 .route-symbol { display: inline-block; color: var(--gold); font-size: 34px; margin-top: 16px; }
 .promo-figure { margin: 0; }
 .promo-image-wrap { overflow: hidden; border-radius: 15px; border: 1px solid #3b555d; background: #06151d; box-shadow: 0 32px 65px #00000025; }
-.promo-image-wrap picture, .promo-image-wrap img { display: block; width: 100%; }
-.promo-image-wrap img { height: auto; object-fit: contain; }
+.promo-image-wrap > .promo-vector { display: block; width: 100%; height: auto; }
 .promo-figure figcaption { display: grid; grid-template-columns: 210px 1fr; gap: 28px; padding: 18px 2px 0; color: var(--quiet); font-size: 11px; line-height: 1.7; }
 .caption-label { color: var(--gold); font-size: 9px; font-weight: 750; letter-spacing: 1.2px; padding-top: 2px; }
 .hero-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding-block: 38px 36px; margin-top: 32px; border-block: 1px solid var(--line); }

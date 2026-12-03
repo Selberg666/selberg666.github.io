@@ -39,9 +39,9 @@
       "sideLabel": "ROMÂNIA + 11 ȚĂRI",
       "sideTitle": "Un drum. Mai multe destinații.",
       "sideText": "Contracte românești și internaționale, în aceeași aplicație.",
-      "promoAlt": "AutoContract 1.23.0: ecranul Acasă și ghidul gratuit pentru acte auto",
-      "promoLabel": "ECRANE DIN VERSIUNEA 1.23.0",
-      "promoCaption": "Prezentare cu ecrane reale AutoContract 1.23.0. Funcțiile de arhivare și Google Drive necesită Pro; documentul final se deblochează separat.",
+      "promoAlt": "AutoContract 1.23.9: ecranul Acasă, cu scanare, contracte și ghidul auto",
+      "promoLabel": "CAPTURĂ DIN VERSIUNEA 1.23.9",
+      "promoCaption": "Ecranul Acasă din versiunea de test AutoContract 1.23.9 (94). Arhiva și Google Drive necesită Pro; documentul final se deblochează separat.",
       "facts": [
         [
           "OCR local",
@@ -56,7 +56,23 @@
           "Confirmi datele înainte de documentul final"
         ]
       ],
-      "image": "/assets/promo-current.jpg"
+      "image": "/assets/promo-current.jpg",
+      "socialAlt": "AutoContract 1.23.0: ecranul Acasă și ghidul gratuit pentru acte auto",
+      "bannerLine1": "Contractul auto,",
+      "bannerLine2": "simplificat.",
+      "bannerLead": "De la citirea actelor la un PDF pregătit pentru semnare.",
+      "bannerPill1": "OCR local",
+      "bannerPill2": "România + 11 țări",
+      "bannerFoot": "Ghid gratuit pentru acte · Single · Personal · Pro",
+      "bannerPill1w": "86",
+      "bannerPill2x": "144",
+      "bannerPill2w": "136",
+      "bannerPill3x": "290",
+      "bannerPill1cx": "91",
+      "bannerPill2cx": "212",
+      "bannerPill3cx": "315",
+      "bannerScreen": "/assets/screens/94-home-ro.webp",
+      "bannerZoom": "Vezi captura la rezoluție completă"
     },
     "vehicleTools": {
       "title": "Cumperi o mașină?",
@@ -468,9 +484,9 @@
       "sideLabel": "ROMANIA + 11 COUNTRIES",
       "sideTitle": "One journey. More destinations.",
       "sideText": "Romanian and international contracts, in the same app.",
-      "promoAlt": "AutoContract 1.23.0: Home and the free vehicle registration checklist",
-      "promoLabel": "SCREENSHOTS FROM VERSION 1.23.0",
-      "promoCaption": "A presentation using real AutoContract 1.23.0 screens. Archive and Google Drive features require Pro; final documents require paid access.",
+      "promoAlt": "AutoContract 1.23.9: Home screen with document scanning, contracts and vehicle paperwork guide",
+      "promoLabel": "SCREENSHOT FROM VERSION 1.23.9",
+      "promoCaption": "Home screen from test version AutoContract 1.23.9 (94). Archive and Google Drive require Pro; final documents require paid access.",
       "facts": [
         [
           "On-device OCR",
@@ -485,7 +501,23 @@
           "Confirm the details before the final document"
         ]
       ],
-      "image": "/assets/promo-current-en.jpg"
+      "image": "/assets/promo-current-en.jpg",
+      "socialAlt": "AutoContract 1.23.0: Home and the free vehicle registration checklist",
+      "bannerLine1": "Vehicle sale paperwork,",
+      "bannerLine2": "simplified.",
+      "bannerLead": "From reading documents to a PDF ready for signing.",
+      "bannerPill1": "On-device OCR",
+      "bannerPill2": "Romania + 11 countries",
+      "bannerFoot": "Free paperwork guide · Single · Personal · Pro",
+      "bannerPill1w": "121",
+      "bannerPill2x": "179",
+      "bannerPill2w": "174",
+      "bannerPill3x": "363",
+      "bannerPill1cx": "108.5",
+      "bannerPill2cx": "266",
+      "bannerPill3cx": "388",
+      "bannerScreen": "/assets/screens/94-home-en.webp",
+      "bannerZoom": "View the full-resolution screenshot"
     },
     "vehicleTools": {
       "title": "Buying a vehicle?",

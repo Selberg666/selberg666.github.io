@@ -21,7 +21,7 @@
   <meta property="og:image" content="https://autocontract.myprintx.com/assets/social-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="$hero_promoAlt">
+  <meta property="og:image:alt" content="$hero_socialAlt">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="$title">
   <meta name="twitter:description" content="$description">
@@ -69,13 +69,11 @@
           <span class="route-symbol" aria-hidden="true">↗</span>
         </aside>
       </div>
-      <figure class="promo-figure">
+      <figure class="promo-figure" id="banner">
         <div class="promo-image-wrap">
-          <picture>
-            <img src="$hero_image" alt="$hero_promoAlt" width="$promo_width" height="$promo_height" fetchpriority="high" decoding="async">
-          </picture>
+          $promo_markup
         </div>
-        <figcaption><span class="caption-label">$hero_promoLabel</span><span>$hero_promoCaption</span></figcaption>
+        <figcaption><span class="caption-label">$hero_promoLabel</span><span>$hero_promoCaption <a href="$hero_bannerScreen">$hero_bannerZoom</a></span></figcaption>
       </figure>
       <div class="hero-facts">$hero_facts</div>
     </section>

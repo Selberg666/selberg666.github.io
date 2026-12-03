@@ -56,6 +56,7 @@ def render(lang: str, content: dict, template: Template) -> str:
         "promo_width": str(width), "promo_height": str(height),
         "footer_links_label": "Informații și contact" if lang == "ro" else "Information and contact",
     })
+    values["promo_markup"] = Template((ROOT / "src/promo.template.svg").read_text(encoding="utf-8")).substitute(values)
     values["nav_links"] = "".join(f'<a href="#{e(anchor)}">{e(label)}</a>' for anchor, label in content["nav"])
     values["hero_facts"] = "".join(f'<div><span class="fact-mark" aria-hidden="true">↳</span><div><strong>{e(title)}</strong><span>{e(text)}</span></div></div>' for title, text in content["hero"]["facts"])
     values["workflow_steps"] = "".join(f'<article data-reveal><span class="step-number">{e(number)}</span><h3>{e(title)}</h3><p>{e(text)}</p></article>' for number, title, text in content["workflow"]["steps"])
