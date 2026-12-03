@@ -186,16 +186,16 @@
       "eyebrow": "DIN APLICAȚIA ACTUALĂ",
       "headline": "Mai puține presupuneri.",
       "accent": "Mai mult de văzut.",
-      "intro": "Ecrane reale din AutoContract 1.23.0 (85), capturate în emulator. Formularele afișate folosesc numai date fictive sau câmpuri necompletate. Aspectul poate varia după dispozitiv și setări.",
+      "intro": "Ecrane reale capturate în emulator. Acasă, scanarea, ghidul și setările sunt din versiunea de test 1.23.9 (94). Capturile formularelor sunt din 1.23.0 și folosesc câmpuri goale sau date fictive.",
       "items": [
         [
-          "01-home-ro.png",
+          "94-home-ro.webp",
           "Acasă, totul la îndemână",
           "Contract România, internațional, ghid și acces rapid.",
-          "Ecran Acasă AutoContract 1.23.0, în modul Trial"
+          "Ecran Acasă AutoContract 1.23.9, în modul Trial"
         ],
         [
-          "05-ocr-ro.png",
+          "94-ocr-ro.webp",
           "Actele, pas cu pas",
           "Fotografiezi ori imporți; verifici separat fiecare parte.",
           "Ghidul OCR AutoContract pentru actele vânzătorului"
@@ -207,9 +207,9 @@
           "Formularul internațional AutoContract cu Germania selectată"
         ],
         [
-          "02-guide-ro.png",
+          "94-guide-ro.webp",
           "Ghid gratuit pentru acte",
-          "Primărie, transcriere sau mașină adusă din străinătate.",
+          "Programări și taxe, Primărie, transcriere și mașini aduse din străinătate.",
           "Ghid gratuit AutoContract pentru actele de înmatriculare"
         ],
         [
@@ -219,7 +219,7 @@
           "Formularul românesc AutoContract cu câmpuri fictive sau goale"
         ],
         [
-          "08-settings-ro.png",
+          "94-settings-ro.webp",
           "Personalizezi interfața",
           "Limbă, aspect, confidențialitate și licențe, într-un singur loc.",
           "Setările AutoContract în limba română"
@@ -290,10 +290,10 @@
         "items": [
           "Un contract România sau internațional",
           "Salvare, printare și distribuire",
-          "Corectarea și regenerarea aceluiași contract",
-          "Ciorna de lucru, păstrată în instalarea curentă"
+          "Corecturi eligibile înainte de primul export reușit",
+          "Copii ale PDF-ului final, fără o plată nouă"
         ],
-        "limit": "Fără arhivă sau Drive. Dezinstalarea ori ștergerea datelor elimină editarea Single; PDF-urile salvate separat rămân.",
+        "limit": "În versiunea de test 1.23.9, primul export reușit fixează conținutul PDF-ului. Nu include arhivă Pro sau Drive.",
         "cta": "Alege Single la previzualizare"
       }
     },
@@ -335,7 +335,7 @@
         ],
         [
           "Ce deblochează Single?",
-          "Single permite exportul și corectarea aceluiași contract în instalarea curentă. O altă parte, un alt vehicul sau un alt formular pot necesita o deblocare nouă. Nu include arhivă ori Drive. Dezinstalarea sau ștergerea datelor elimină editabilitatea locală; PDF-urile deja salvate separat rămân."
+          "Single deblochează un contract. În versiunea de test 1.23.9 poți face corecturi eligibile până la primul export reușit. După aceea poți salva, tipări sau distribui din nou același PDF, fără să îi modifici conținutul. PDF-urile salvate separat rămân după dezinstalare."
         ],
         [
           "Ghidul pentru acte înlocuiește cerințele autorităților?",
@@ -386,7 +386,7 @@
       "privacy": "Confidențialitate",
       "terms": "Termeni de utilizare",
       "contact": "Contact",
-      "version": "Prezentarea include noutățile din 1.23.7 (92)",
+      "version": "Capturi din versiunea de test 1.23.9 (94)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Înapoi sus"
     },
@@ -615,16 +615,16 @@
       "eyebrow": "FROM THE CURRENT APP",
       "headline": "Less guesswork.",
       "accent": "More to see.",
-      "intro": "Real AutoContract 1.23.0 (85) screens captured in an emulator. Forms use fictional data or empty fields only. Appearance may vary by device and settings.",
+      "intro": "Real emulator screenshots. Home, scanning, the registration guide and settings are from test version 1.23.9 (94). The form screenshots are from 1.23.0 and use blank fields or fictional data.",
       "items": [
         [
-          "01-home-en.png",
+          "94-home-en.webp",
           "Everything within reach",
           "Romanian and international contracts, the guide and quick access.",
-          "AutoContract 1.23.0 Home screen in Trial mode"
+          "AutoContract 1.23.9 Home screen in Trial mode"
         ],
         [
-          "05-ocr-ro.png",
+          "94-ocr-ro.webp",
           "Document entry, step by step",
           "Capture or import documents, then review each party separately.",
           "AutoContract guided OCR entry for seller documents"
@@ -636,9 +636,9 @@
           "AutoContract international form with Germany selected"
         ],
         [
-          "02-guide-en.png",
+          "94-guide-en.webp",
           "Free paperwork checklist",
-          "Local taxes, ownership transfer or a vehicle imported into Romania.",
+          "Appointments and fees, local taxes, ownership transfer and imported vehicles.",
           "AutoContract free Romanian vehicle registration checklist"
         ],
         [
@@ -648,7 +648,7 @@
           "AutoContract Romanian form with fictional or empty fields"
         ],
         [
-          "08-settings-en.png",
+          "94-settings-en.webp",
           "Make the interface yours",
           "Language, appearance, privacy and access options in one place.",
           "AutoContract settings in English"
@@ -719,10 +719,10 @@
         "items": [
           "One Romanian or international agreement",
           "Saving, printing and sharing",
-          "Correct and regenerate the same agreement",
-          "Working copy retained on this installation"
+          "Eligible corrections before the first successful export",
+          "Copies of the final PDF at no extra charge"
         ],
-        "limit": "No archive or Drive. Uninstalling or clearing app data removes Single editing; separately saved PDFs remain.",
+        "limit": "In test version 1.23.9, the first successful export locks the PDF content. No Pro archive or Drive.",
         "cta": "Choose Single in the preview"
       }
     },
@@ -764,7 +764,7 @@
         ],
         [
           "What does Single unlock?",
-          "Single enables export and corrections for the same agreement on the current installation. Different parties, vehicle or template may require another unlock. No archive or Drive is included. Uninstalling or clearing app data removes local editing; separately saved PDFs remain."
+          "Single unlocks one agreement. In test version 1.23.9, you can make eligible corrections until the first successful export. After that, you can save, print or share copies of that PDF without changing its content. Separately saved PDFs remain after uninstalling."
         ],
         [
           "Does the checklist replace official requirements?",
@@ -815,7 +815,7 @@
       "privacy": "Privacy",
       "terms": "Terms of use",
       "contact": "Contact",
-      "version": "Includes what's new in 1.23.7 (92)",
+      "version": "Includes screenshots from test version 1.23.9 (94)",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Back to top"
     },
