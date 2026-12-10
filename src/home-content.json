@@ -133,12 +133,13 @@
       "intro": "Alegi fluxul potrivit tranzacției tale: citirea actelor pentru contractul românesc sau completarea manuală pentru un contract internațional.",
       "romanianLabel": "CONTRACT ROMÂNIA",
       "romanianTitle": "Actele tale, în formularul ITL 054.",
-      "romanianText": "Citești documentele de identitate și ale vehiculului, verifici datele și pregătești contractul românesc.",
+      "romanianText": "Pregătești contractul românesc ITL 054 pentru un cumpărător persoană fizică sau, din versiunea 1.23.13, persoană juridică.",
       "romanianItems": [
         "OCR local pentru CI, CIV și certificat de înmatriculare",
         "Import simultan față/verso și verificare cu fragment din act",
         "Completare manuală, corecturi și semnături opționale",
-        "Contractul și copiile documentelor în același PDF, la alegere"
+        "Contractul și copiile documentelor în același PDF, la alegere",
+        "Datele firmei se completează manual. Actul reprezentantului și certificatul firmei sunt anexe opționale."
       ],
       "romanianFoot": "România · Formular ITL 054",
       "internationalLabel": "CONTRACT INTERNAȚIONAL",
@@ -147,7 +148,7 @@
       "internationalItems": [
         "Română + limba țării sau numai limba străină",
         "Cumpărător persoană fizică ori companie",
-        "PDF pregătit pentru tipărire și semnare fizică"
+        "Contractele de două pagini se pot tipări față-verso pe o singură coală."
       ],
       "countriesLabel": "11 țări pentru contractele internaționale",
       "countries": [
@@ -274,7 +275,7 @@
           "Salvare, printare și distribuire",
           "Licență pentru utilizare necomercială"
         ],
-        "limit": "Fără arhivă internă, bază de date clienți/vehicule sau Google Drive.",
+        "limit": "PDF-urile finalizate se pot redeschide din „Contractele mele” începând cu versiunea 1.23.13. Arhiva, datele reutilizabile și Google Drive sunt funcții Pro.",
         "cta": "Alege Personal în aplicație"
       },
       "pro": {
@@ -309,7 +310,7 @@
           "Corecturi eligibile înainte de primul export reușit",
           "Copii ale PDF-ului final, fără o plată nouă"
         ],
-        "limit": "În versiunea de test 1.23.9, primul export reușit fixează conținutul PDF-ului. Nu include arhivă Pro sau Drive.",
+        "limit": "Primul export reușit fixează conținutul PDF-ului. Poți redeschide documentul și exporta alte copii fără o plată nouă.",
         "cta": "Alege Single la previzualizare"
       }
     },
@@ -317,7 +318,7 @@
       "eyebrow": "DOCUMENTE PERSONALE. ALEGERI CLARE.",
       "headline": "Datele tale.",
       "accent": "Traseul ales de tine.",
-      "intro": "Citirea actelor și generarea PDF-urilor sunt locale. Organizarea pe termen lung și conectarea Google Drive sunt opțiuni distincte ale planului Pro.",
+      "intro": "Citirea actelor, generarea PDF-urilor și accesul la copiile locale se fac pe dispozitiv. Arhivarea și conectarea Google Drive sunt funcții Pro.",
       "items": [
         [
           "01",
@@ -326,8 +327,8 @@
         ],
         [
           "02",
-          "Personal, fără arhivă internă",
-          "Lucrezi cu previzualizări temporare și păstrezi documentele pe care le salvezi explicit în locația aleasă."
+          "PDF-uri finalizate, păstrate local",
+          "Din versiunea 1.23.13, „Contractele mele” afișează PDF-urile locale finalizate cu Personal și Single. PDF-urile exportate separat rămân la destinația aleasă."
         ],
         [
           "03",
@@ -351,7 +352,7 @@
         ],
         [
           "Ce deblochează Single?",
-          "Single deblochează un contract. În versiunea de test 1.23.9 poți face corecturi eligibile până la primul export reușit. După aceea poți salva, tipări sau distribui din nou același PDF, fără să îi modifici conținutul. PDF-urile salvate separat rămân după dezinstalare."
+          "Single deblochează un contract. Poți face corecturi eligibile până la primul export reușit. După aceea poți salva, tipări sau distribui din nou același PDF, cu conținutul fixat. PDF-urile salvate separat rămân după dezinstalare."
         ],
         [
           "Ghidul pentru acte înlocuiește cerințele autorităților?",
@@ -359,7 +360,15 @@
         ],
         [
           "Funcționează fără internet?",
-          "OCR-ul și generarea PDF-urilor sunt locale. Internetul este necesar pentru achiziții, restaurarea și verificarea licențelor prin Google Play, precum și pentru funcțiile Google Drive."
+          "OCR-ul și generarea PDF-urilor sunt locale. În versiunea 1.23.13, poți redeschide offline și PDF-urile finalizate păstrate în „Contractele mele”. Achizițiile, restaurarea și verificarea licențelor prin Google Play și funcțiile Drive necesită internet."
+        ],
+        [
+          "Unde găsesc PDF-urile finalizate cu Personal sau Single?",
+          "În versiunea 1.23.13, intră la Acasă → Contracte. Lista include PDF-urile finalizate păstrate în aplicație. Pentru un PDF Personal exportat înainte de această versiune, verifică destinația unde l-ai salvat."
+        ],
+        [
+          "Pot face un contract ITL 054 cu o firmă drept cumpărător fără fotografii?",
+          "Da. Din versiunea 1.23.13, alege „Persoană juridică” la cumpărător și completează manual datele firmei și ale reprezentantului. Pozele sunt opționale. Pentru OCR poți folosi actul reprezentantului, iar în previzualizare alegi ce anexe intră în PDF."
         ],
         [
           "Trebuie să verific datele citite automat?",
@@ -408,18 +417,18 @@
     },
     "new": {
       "eyebrow": "MAI CLAR, DE LA PRIMUL PAS",
-      "headline": "Mai mult decât un formular.",
-      "intro": "Noutățile care te ajută să pregătești, să verifici și să păstrezi documentele în ritmul tău.",
+      "headline": "Contractele tale, la îndemână.",
+      "intro": "Versiunea 1.23.13 (98) aduce noutăți pentru testerii Alpha. Verifică în Google Play când actualizarea devine disponibilă pentru contul tău.",
       "items": [
         [
           "01",
-          "Ghid gratuit pentru acte auto",
-          "Alegi situația vehiculului și vezi o listă orientativă pentru Primărie, RAR și înmatriculare. Verifică cerințele autorității competente."
+          "Contractele mele",
+          "În Acasă → Contracte găsești la un loc contractele Single finalizate și PDF-urile păstrate după finalizarea cu Personal. Le poți redeschide fără internet."
         ],
         [
           "02",
-          "Față și verso, împreună",
-          "Selectezi ambele fotografii ale cărții de identitate în același import, fără să reiei fluxul."
+          "Cumpărător persoană juridică",
+          "În ITL 054 completezi datele firmei și ale reprezentantului. Poți scana actul reprezentantului și alegi în previzualizare ce copii incluzi în PDF."
         ],
         [
           "03",
@@ -578,12 +587,13 @@
       "intro": "Choose the process that fits your transaction: document reading for a Romanian contract, or manual entry for an international contract.",
       "romanianLabel": "ROMANIAN CONTRACT",
       "romanianTitle": "Your details, in the ITL 054 form.",
-      "romanianText": "Read identity and vehicle documents, check the details and prepare the Romanian vehicle sale contract.",
+      "romanianText": "Prepare a Romanian ITL 054 agreement for an individual buyer or, starting with version 1.23.13, a company buyer.",
       "romanianItems": [
         "On-device OCR for identity and vehicle documents",
         "Import front/back together; compare results with the document crop",
         "Manual entry, corrections and optional drawn signatures",
-        "Combine the agreement and document copies in one PDF, if selected"
+        "Combine the agreement and document copies in one PDF, if selected",
+        "Enter company details manually. The representative’s ID and company certificate are optional attachments."
       ],
       "romanianFoot": "Romania · ITL 054 form",
       "internationalLabel": "INTERNATIONAL CONTRACT",
@@ -592,7 +602,7 @@
       "internationalItems": [
         "Romanian + the country's language, or the foreign language only",
         "Individual or company buyer",
-        "PDF ready for printing and physical signatures"
+        "Print a two-page agreement double-sided on one sheet."
       ],
       "countriesLabel": "11 countries for international contracts",
       "countries": [
@@ -719,7 +729,7 @@
           "Saving, printing and sharing",
           "Licence for non-commercial use"
         ],
-        "limit": "No in-app archive, client/vehicle database or Google Drive.",
+        "limit": "Reopen completed PDFs from My Contracts starting with version 1.23.13. The archive, reusable records and Google Drive are Pro features.",
         "cta": "Choose Personal in the app"
       },
       "pro": {
@@ -754,7 +764,7 @@
           "Eligible corrections before the first successful export",
           "Copies of the final PDF at no extra charge"
         ],
-        "limit": "In test version 1.23.9, the first successful export locks the PDF content. No Pro archive or Drive.",
+        "limit": "The first successful export locks the PDF content. Reopen the agreement and export more copies at no extra charge.",
         "cta": "Choose Single in the preview"
       }
     },
@@ -762,7 +772,7 @@
       "eyebrow": "PERSONAL DOCUMENTS. CLEAR CHOICES.",
       "headline": "Your data.",
       "accent": "Your choice of route.",
-      "intro": "Document reading and PDF generation run locally. Long-term organisation and connecting Google Drive are separate Pro options.",
+      "intro": "Document reading, PDF generation and access to local copies happen on your device. Archiving and connecting Google Drive are Pro features.",
       "items": [
         [
           "01",
@@ -771,8 +781,8 @@
         ],
         [
           "02",
-          "Personal, without an in-app archive",
-          "Work with temporary previews and keep documents you explicitly save to your chosen location."
+          "Completed PDFs on your device",
+          "Starting with version 1.23.13, My Contracts lists completed Personal and Single PDFs stored in the app. Separately exported PDFs stay at the destination you chose."
         ],
         [
           "03",
@@ -796,7 +806,7 @@
         ],
         [
           "What does Single unlock?",
-          "Single unlocks one agreement. In test version 1.23.9, you can make eligible corrections until the first successful export. After that, you can save, print or share copies of that PDF without changing its content. Separately saved PDFs remain after uninstalling."
+          "Single unlocks one agreement. You can make eligible corrections until the first successful export. After that, you can save, print or share copies of that fixed PDF. Separately saved PDFs remain after uninstalling."
         ],
         [
           "Does the checklist replace official requirements?",
@@ -804,7 +814,15 @@
         ],
         [
           "Does it work without the internet?",
-          "OCR and PDF generation run locally. Internet access is needed for purchases, restoring and verifying Google Play licences, and Google Drive features."
+          "OCR and PDF generation run locally. In version 1.23.13, you can also reopen completed PDFs stored in My Contracts offline. Google Play purchases, licence restoration and verification, and Google Drive features require an internet connection."
+        ],
+        [
+          "Where are my completed Personal and Single PDFs?",
+          "In version 1.23.13, go to Home → Contracts. The list includes completed PDFs stored in the app. For a Personal PDF exported before this version, check the destination where you saved it."
+        ],
+        [
+          "Can I use a company buyer on ITL 054 without photos?",
+          "Yes. Starting with version 1.23.13, select Company for the buyer and enter the company and representative details manually. Photos are optional. You can use OCR on the representative’s ID and choose in preview which documents to attach."
         ],
         [
           "Do I need to check automatically read details?",
@@ -853,18 +871,18 @@
     },
     "new": {
       "eyebrow": "CLEARER FROM THE FIRST STEP",
-      "headline": "More than a form.",
-      "intro": "Tools that help you prepare, review and keep documents in a way that works for you.",
+      "headline": "Your completed contracts, together.",
+      "intro": "Version 1.23.13 (98) adds features for Alpha testers. Check Google Play for update availability on your account.",
       "items": [
         [
           "01",
-          "Free vehicle paperwork checklist",
-          "Select the vehicle situation for an indicative list covering local taxes, RAR and Romanian registration. Check with the relevant authority."
+          "My Contracts",
+          "Open Home → Contracts to find completed Single agreements alongside PDFs kept after completion with Personal. You can reopen them offline."
         ],
         [
           "02",
-          "Front and back, together",
-          "Select both sides of an identity card in one import, without restarting the workflow."
+          "Company buyers on ITL 054",
+          "Enter the company and representative details. You can scan the representative’s ID and choose which document copies to attach to the PDF in preview."
         ],
         [
           "03",
