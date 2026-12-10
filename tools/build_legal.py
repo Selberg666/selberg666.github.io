@@ -7,8 +7,8 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://autocontract.myprintx.com"
 LABELS = {
-    "ro": {"privacy": "Politica de confidențialitate", "terms": "Termeni și Condiții", "home": "Acasă", "privacyNav": "Confidențialitate", "termsNav": "Termeni", "skip": "Sari la conținut", "updated": "Actualizat: 21 noiembrie 2026", "contents": "Pe această pagină", "references": "Referințe și servicii externe", "navigation": "Navigare principală", "language": "Limba site-ului", "description": "AutoContract: OCR local, sesiuni temporare, arhivă Pro și Google Drive opțional, achiziții Google Play și condițiile licențelor Single, Personal și Professional."},
-    "en": {"privacy": "Privacy policy", "terms": "Terms of Service", "home": "Home", "privacyNav": "Privacy", "termsNav": "Terms", "skip": "Skip to content", "updated": "Updated: 21 November 2026", "contents": "On this page", "references": "References and external services", "navigation": "Main navigation", "language": "Website language", "description": "AutoContract: local OCR, temporary sessions, Pro archive, optional Google Drive, Google Play purchases and Single, Personal and Professional licence conditions."},
+    "ro": {"privacy": "Politica de confidențialitate", "terms": "Termeni și Condiții", "home": "Acasă", "privacyNav": "Confidențialitate", "termsNav": "Termeni", "skip": "Sari la conținut", "contents": "Pe această pagină", "references": "Referințe și servicii externe", "navigation": "Navigare principală", "language": "Limba site-ului", "description": "AutoContract: OCR local, sesiuni temporare, arhivă Pro și Google Drive opțional, achiziții Google Play și condițiile licențelor Single, Personal și Professional."},
+    "en": {"privacy": "Privacy policy", "terms": "Terms of Service", "home": "Home", "privacyNav": "Privacy", "termsNav": "Terms", "skip": "Skip to content", "contents": "On this page", "references": "References and external services", "navigation": "Main navigation", "language": "Website language", "description": "AutoContract: local OCR, temporary sessions, Pro archive, optional Google Drive, Google Play purchases and Single, Personal and Professional licence conditions."},
 }
 REFERENCES = [
     ("Google ML Kit", "https://developers.google.com/ml-kit/android-data-disclosure"),
@@ -48,7 +48,7 @@ def provider_contact(provider):
             f'<a href="mailto:{email}">{email}</a></address>')
 
 
-def terms_date(iso, lang):
+def revision_date(iso, lang):
     day = date.fromisoformat(iso)
     months = ("ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie"
               if lang == "ro" else "January February March April May June July August September October November December")
@@ -56,7 +56,7 @@ def terms_date(iso, lang):
     return f'{label} · <time datetime="{iso}">{day.day} {months.split()[day.month - 1]} {day.year}</time>'
 
 
-def render(kind, filename, lang, sections, terms=None):
+def render(kind, filename, lang, sections, updated_on, terms=None):
     t = LABELS[lang]
     prefix = "/en" if lang == "en" else ""
     title = t[kind]
@@ -72,7 +72,7 @@ def render(kind, filename, lang, sections, terms=None):
         contents += f'<li><a href="#references">{t["references"]}</a></li>'
     references = "".join(f'<li><a href="{url}">{name}<span aria-hidden="true"> ↗</span></a></li>'
                          for name, url in (TERMS_REFERENCES[lang] if terms else REFERENCES))
-    updated = terms_date(terms["updated"], lang) if terms else f'{t["updated"]} · 1.23.0 (85)'
+    updated = revision_date(updated_on, lang)
     fixed_language = ' data-fixed-language' if terms else ''
     description = t["description"]
     if terms:
@@ -122,7 +122,8 @@ def main():
             target = ROOT / ("en/" if lang == "en" else "") / filename
             revision = terms if kind == "terms" else None
             sections = (terms[lang] if revision else source[kind][lang])
-            target.write_text(render(kind, filename, lang, sections, revision), encoding="utf-8", newline="\n")
+            updated_on = terms["updated"] if revision else source["privacyUpdated"]
+            target.write_text(render(kind, filename, lang, sections, updated_on, revision), encoding="utf-8", newline="\n")
             print("Rendered", target.relative_to(ROOT))
 
 

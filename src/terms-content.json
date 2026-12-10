@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-12-10",
   "provider": {
     "name": "Grebles Cristian Gabriel",
     "address": "Str. Dumbrava Minunată nr. 9, Fălticeni, jud. Suceava, România",
@@ -25,11 +25,11 @@
     ],
     [
       "AutoContract Single",
-      "Single este o deblocare printr-o singură plată pentru exportul și regenerarea aceluiași contract în instalarea curentă. Prețul de referință pentru România la data actualizării este 39,99 RON. Contractul este identificat prin părți, vehicul și formular. Poți corecta numele, adresele, prețul și data; corecturile limitate ale unui singur identificator sunt evaluate față de datele de la cumpărare. Înlocuirea părților, vehiculului sau formularului necesită altă deblocare ori Personal/Pro. Nu include arhivă sau Google Drive. Dovada deblocării și ciorna se păstrează local. Dezinstalarea ori ștergerea datelor aplicației elimină dreptul local și editabilitatea; reinstalarea nu le restaurează. PDF-urile salvate separat rămân la destinația aleasă. Drepturile achizițiilor Personal și Pro existente nu sunt retrase prin introducerea Single."
+      "Single este o deblocare printr-o singură plată pentru exportul și regenerarea aceluiași contract în instalarea curentă. Prețul de referință pentru România la data actualizării este 39,99 RON. Contractul este identificat prin părți, vehicul și formular. Poți corecta numele, adresele, prețul și data; corecturile limitate ale unui singur identificator sunt evaluate față de datele de la cumpărare. Înlocuirea părților, vehiculului sau formularului necesită altă deblocare ori Personal/Pro. Nu include arhivă sau Google Drive. Dovada deblocării și ciorna se păstrează local. Dezinstalarea ori ștergerea datelor aplicației elimină dreptul local și editabilitatea; reinstalarea nu le restaurează. PDF-urile salvate separat rămân la destinația aleasă. Drepturile achizițiilor Personal și Pro existente nu sunt retrase prin introducerea Single.\n\nCorecturile eligibile sunt disponibile până la primul export reușit. După finalizare poți consulta PDF-ul păstrat local și salva, tipări sau distribui alte copii ale aceluiași document, fără o plată nouă."
     ],
     [
       "AutoContract Personal",
-      "Personal se cumpără o singură dată, fără abonament. Prețul de referință pentru România la data actualizării este 149,99 RON. Cât timp achiziția este validă, licența permite generarea nelimitată a contractelor românești și internaționale și exportul PDF-urilor curate, pentru uz personal și necomercial. Nu include arhiva internă, baza de clienți și vehicule sau sincronizarea prin Drive pentru contracte noi. Poți salva explicit PDF-ul la destinația aleasă. Serviciile prestate contra cost pentru terți cer licența comercială Pro."
+      "Personal se cumpără o singură dată, fără abonament. Prețul de referință pentru România la data actualizării este 149,99 RON. Cât timp achiziția este validă, licența permite generarea nelimitată a contractelor românești și internaționale și exportul PDF-urilor curate, pentru uz personal și necomercial. Nu include arhiva internă, baza de clienți și vehicule sau sincronizarea prin Drive pentru contracte noi. Poți salva explicit PDF-ul la destinația aleasă. Serviciile prestate contra cost pentru terți cer licența comercială Pro.\n\nDin versiunea 1.23.13, PDF-urile finalizate cu Personal se pot redeschide din „Contractele mele”, în aceeași instalare, cu licența Personal validă. Arhiva Professional și Google Drive sunt funcții Pro."
     ],
     [
       "AutoContract Pro / Professional",
@@ -103,11 +103,11 @@
     ],
     [
       "AutoContract Single",
-      "Single is a one-time payment to unlock export and regeneration of the same agreement on the current installation. The reference price for Romania at the revision date is RON 39.99. The agreement is identified by its parties, vehicle and template. You can correct names, addresses, price and date; limited corrections to one identifier are assessed against the original purchase details. Replacing parties, vehicle or template requires another unlock or Personal/Pro. No archive or Google Drive is included. The unlock evidence and working copy are stored locally. Uninstalling or clearing app data removes the local entitlement and editing; reinstalling does not restore them. Separately saved PDFs remain at their chosen destination. Introducing Single does not withdraw existing Personal or Pro purchase rights."
+      "Single is a one-time payment to unlock export and regeneration of the same agreement on the current installation. The reference price for Romania at the revision date is RON 39.99. The agreement is identified by its parties, vehicle and template. You can correct names, addresses, price and date; limited corrections to one identifier are assessed against the original purchase details. Replacing parties, vehicle or template requires another unlock or Personal/Pro. No archive or Google Drive is included. The unlock evidence and working copy are stored locally. Uninstalling or clearing app data removes the local entitlement and editing; reinstalling does not restore them. Separately saved PDFs remain at their chosen destination. Introducing Single does not withdraw existing Personal or Pro purchase rights.\n\nEligible corrections are available until the first successful export. Once completed, you can view the locally stored PDF and save, print or share additional copies of the same document without another payment."
     ],
     [
       "AutoContract Personal",
-      "Personal is a one-time purchase, with no subscription. The reference price for Romania at the revision date is RON 149.99. While the purchase is valid, the licence allows unlimited generation of Romanian and international agreements and export of clean PDFs for personal, non-commercial use. It does not include the internal archive, client and vehicle records, or Drive sync for new contracts. You can explicitly save a PDF to your chosen destination. Paid contract-preparation services for third parties require the Pro commercial licence."
+      "Personal is a one-time purchase, with no subscription. The reference price for Romania at the revision date is RON 149.99. While the purchase is valid, the licence allows unlimited generation of Romanian and international agreements and export of clean PDFs for personal, non-commercial use. It does not include the internal archive, client and vehicle records, or Drive sync for new contracts. You can explicitly save a PDF to your chosen destination. Paid contract-preparation services for third parties require the Pro commercial licence.\n\nStarting with version 1.23.13, PDFs completed with Personal can be reopened from My Contracts on the same installation with a valid Personal licence. The Professional archive and Google Drive are Pro features."
     ],
     [
       "AutoContract Pro / Professional",
