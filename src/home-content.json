@@ -105,8 +105,8 @@
       "steps": [
         [
           "01",
-          "Adaugi documentele",
-          "Fotografiezi actele sau imporți imagini și PDF-uri. Pentru o carte de identitate cu date pe verso, poți selecta împreună fotografiile față și verso."
+          "Scanezi sau completezi manual",
+          "Poți fotografia actele, importa imagini și PDF-uri sau introduce datele manual. Pentru o carte de identitate cu date pe verso, selectează ambele fotografii împreună."
         ],
         [
           "02",
@@ -347,6 +347,14 @@
           "Aplicația este în Closed Testing. Ai nevoie de un cont Google autorizat pentru testare și de înscrierea în program. Folosește același cont pentru înscriere și instalare. Dacă nu ai acces, contactează dezvoltatorul."
         ],
         [
+          "Trebuie să îmi scriu numele sau să aleg un plan la pornire?",
+          "Din versiunea 1.23.20, alegi limba și ajungi direct la Acasă. Profilul pentru acorduri este opțional și îl poți completa în Setări. Datele vânzătorului și ale cumpărătorului se completează separat, în contract."
+        ],
+        [
+          "Am nevoie de Google Drive ca să cumpăr un contract?",
+          "Nu. Achizițiile și verificarea licenței folosesc contul din Google Play. Single și Personal funcționează fără conectare la Drive. În Pro, autorizezi Drive separat, doar dacă vrei să sincronizezi arhiva."
+        ],
+        [
           "Ce pot face gratuit?",
           "OCR-ul local, completarea manuală, verificarea datelor, previzualizarea SPECIMEN și ghidul pentru acte auto sunt gratuite. Exportul contractului final fără marcaj necesită Single, Personal sau Pro."
         ],
@@ -360,11 +368,11 @@
         ],
         [
           "Funcționează fără internet?",
-          "OCR-ul și generarea PDF-urilor sunt locale. În versiunea 1.23.13, poți redeschide offline și PDF-urile finalizate păstrate în „Contractele mele”. Achizițiile, restaurarea și verificarea licențelor prin Google Play și funcțiile Drive necesită internet."
+          "OCR-ul și generarea PDF-urilor sunt locale. Poți redeschide offline și PDF-urile finalizate păstrate în „Contractele mele”. Achizițiile, restaurarea și verificarea licențelor prin Google Play și funcțiile Drive necesită internet."
         ],
         [
           "Unde găsesc PDF-urile finalizate cu Personal sau Single?",
-          "În versiunea 1.23.13, intră la Acasă → Contracte. Lista include PDF-urile finalizate păstrate în aplicație. Pentru un PDF Personal exportat înainte de această versiune, verifică destinația unde l-ai salvat."
+          "Din Acasă, apasă Contracte. În lista „Contractele mele” găsești PDF-urile finalizate păstrate în aplicație. Pentru un PDF Personal exportat înainte de versiunea 1.23.13, verifică destinația unde l-ai salvat."
         ],
         [
           "Pot face un contract ITL 054 cu o firmă drept cumpărător fără fotografii?",
@@ -416,39 +424,39 @@
       "back": "Înapoi sus"
     },
     "new": {
-      "eyebrow": "MAI CLAR, DE LA PRIMUL PAS",
-      "headline": "Contractele tale, la îndemână.",
-      "intro": "Versiunea 1.23.13 (98) aduce noutăți pentru testerii Alpha. Verifică în Google Play când actualizarea devine disponibilă pentru contul tău.",
+      "eyebrow": "NOUTĂȚI PENTRU TESTERII ALPHA",
+      "headline": "Alegi limba și poți începe.",
+      "intro": "În AutoContract 1.23.20 (105), după ce alegi limba, ajungi direct pe ecranul Acasă. Verifică în Google Play dacă actualizarea este disponibilă pentru contul tău de tester.",
       "items": [
         [
           "01",
-          "Contractele mele",
-          "În Acasă → Contracte găsești la un loc contractele Single finalizate și PDF-urile păstrate după finalizarea cu Personal. Le poți redeschide fără internet."
+          "Începi fără profil",
+          "Scanezi actele sau completezi manual datele. Poți verifica gratuit previzualizarea SPECIMEN fără să introduci numele utilizatorului sau să alegi un plan."
         ],
         [
           "02",
-          "Cumpărător persoană juridică",
-          "În ITL 054 completezi datele firmei și ale reprezentantului. Poți scana actul reprezentantului și alegi în previzualizare ce copii incluzi în PDF."
+          "Ai deja Personal?",
+          "Am corectat blocajul de la pornire. Când licența este recunoscută, poți continua din Acasă fără să alegi din nou un plan."
         ],
         [
           "03",
-          "Valoarea și actul, în aceeași privire",
-          "Câmpul de corectat, fragmentul, lupa și aplicarea sunt aduse în vedere, inclusiv când apare tastatura."
+          "Google Drive la alegere",
+          "În Pro poți păstra arhiva doar pe telefon. Dacă alegi Drive și conectarea durează prea mult, o poți anula și relua mai târziu."
         ],
         [
           "04",
-          "Contractul și copiile în același PDF",
-          "Alegi ce documente pregătești pentru dosar; verifici conținutul înainte de salvare sau distribuire."
+          "Contractele mele",
+          "Din Acasă → Contracte poți redeschide fără internet PDF-urile finalizate cu Single sau Personal și păstrate în aplicație."
         ],
         [
           "05",
-          "Continui sau renunți la o ciornă",
-          "Reiei contractele în lucru ori elimini o ciornă abandonată, fără să ștergi PDF-urile salvate separat."
+          "Anexe pentru firme",
+          "La un contract ITL 054 cu o firmă drept cumpărător, poți decupa sau roti actul reprezentantului și certificatul firmei. Alegi ce anexe incluzi în PDF."
         ],
         [
           "06",
-          "Interfață în română și engleză",
-          "Pași vizibili, buton de continuare și opțiuni de aspect. Funcțiile Pro păstrează organizarea în arhivă și Drive."
+          "Persoane și vehicule în Pro",
+          "La ultima verificare poți activa salvarea automată a datelor validate. Le poți refolosi la următorul contract, chiar dacă nu folosești Drive."
         ]
       ]
     }
@@ -559,8 +567,8 @@
       "steps": [
         [
           "01",
-          "Add the documents",
-          "Take photos or import images and PDFs. For an identity card with details on the back, you can select the front and back photos together."
+          "Scan or enter details manually",
+          "Photograph documents, import images and PDFs or type in the details. For an ID card with information on both sides, you can select the two photos together."
         ],
         [
           "02",
@@ -801,6 +809,14 @@
           "The app is in Closed Testing. You need a Google account authorised for testing and must join the programme. Use the same account for enrolment and installation. Contact the developer if you do not have access."
         ],
         [
+          "Do I need to enter my name or choose a plan at startup?",
+          "From version 1.23.20, choose your language to go straight to Home. You can fill in the optional profile for consent forms in Settings. Seller and buyer details are entered separately in the agreement."
+        ],
+        [
+          "Do I need Google Drive to buy a contract?",
+          "No. Purchases and licence checks use your Google Play account. Single and Personal work without connecting Drive. With Pro, you authorise Drive separately if you want to sync your archive."
+        ],
+        [
           "What can I do for free?",
           "On-device OCR, manual entry, data review, SPECIMEN previews and the paperwork checklist are free. Exporting a final agreement without a watermark requires Single, Personal or Pro."
         ],
@@ -814,11 +830,11 @@
         ],
         [
           "Does it work without the internet?",
-          "OCR and PDF generation run locally. In version 1.23.13, you can also reopen completed PDFs stored in My Contracts offline. Google Play purchases, licence restoration and verification, and Google Drive features require an internet connection."
+          "OCR and PDF generation run locally. You can also reopen completed PDFs stored in My Contracts offline. Google Play purchases, licence restoration and verification, and Google Drive features require an internet connection."
         ],
         [
           "Where are my completed Personal and Single PDFs?",
-          "In version 1.23.13, go to Home → Contracts. The list includes completed PDFs stored in the app. For a Personal PDF exported before this version, check the destination where you saved it."
+          "Select Contracts on the Home screen. My Contracts lists completed PDFs stored in the app. For a Personal PDF exported before version 1.23.13, check the destination where you saved it."
         ],
         [
           "Can I use a company buyer on ITL 054 without photos?",
@@ -870,39 +886,39 @@
       "back": "Back to top"
     },
     "new": {
-      "eyebrow": "CLEARER FROM THE FIRST STEP",
-      "headline": "Your completed contracts, together.",
-      "intro": "Version 1.23.13 (98) adds features for Alpha testers. Check Google Play for update availability on your account.",
+      "eyebrow": "WHAT’S NEW FOR ALPHA TESTERS",
+      "headline": "Choose your language and get started.",
+      "intro": "In AutoContract 1.23.20 (105), choosing your language takes you straight to Home. Check Google Play to see if the update is available for your tester account.",
       "items": [
         [
           "01",
-          "My Contracts",
-          "Open Home → Contracts to find completed Single agreements alongside PDFs kept after completion with Personal. You can reopen them offline."
+          "Start without a profile",
+          "Scan documents or enter the details manually. Review the free SPECIMEN preview without entering a user name or selecting a plan."
         ],
         [
           "02",
-          "Company buyers on ITL 054",
-          "Enter the company and representative details. You can scan the representative’s ID and choose which document copies to attach to the PDF in preview."
+          "Already have Personal?",
+          "We fixed a startup issue. Once your licence is recognised, you can continue from Home without having to choose a plan again."
         ],
         [
           "03",
-          "The value and source, side by side",
-          "The field, document crop, magnifier and apply action are brought into view, including when the keyboard opens."
+          "Google Drive is optional",
+          "With Pro, you can keep your archive on your phone. If you choose Drive and the connection takes too long, you can cancel and try again later."
         ],
         [
           "04",
-          "Agreement and copies in one PDF",
-          "Choose the documents for your file and review the contents before saving or sharing."
+          "My Contracts",
+          "Go to Home → Contracts to reopen completed Single and Personal PDFs stored in the app, even when you’re offline."
         ],
         [
           "05",
-          "Resume or discard a working copy",
-          "Continue an unfinished agreement or remove an abandoned draft while keeping separately exported PDFs."
+          "Attachments for company buyers",
+          "For an ITL 054 agreement with a company buyer, crop or rotate the representative’s ID and company registration certificate. Choose which copies to include in the PDF."
         ],
         [
           "06",
-          "Romanian and English interface",
-          "Visible steps, a clear Continue action and appearance options. Pro adds archive and optional Drive organisation."
+          "People and Vehicles in Pro",
+          "At the final check, you can turn on automatic saving of verified details. Reuse them in your next agreement even if you don’t use Drive."
         ]
       ]
     }
