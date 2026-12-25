@@ -36,6 +36,16 @@ def main():
             assert any(t == "meta" and a.get("name") == "description" and a.get("content") for t, a in page.nodes)
             assert any(t == "link" and a.get("rel") == "canonical" for t, a in page.nodes)
             assert {"ro", "en"}.issubset({a.get("hreflang") for t, a in page.nodes if t == "link" and a.get("rel") == "alternate"})
+        if name in ("index.html", "en/index.html"):
+            store = "https://play.google.com/store/apps/details?id=ro.myprintx.autocontract"
+            links = [a.get("href") for tag, a in page.nodes if tag == "a"]
+            assert links.count(store) >= 3, (name, "missing public install links")
+            for marker in ("/apps/testing/", "testare închisă", "closed testing", "tester", "join the test"):
+                assert marker not in text.casefold(), (name, "obsolete testing invitation", marker)
+            for attr, key in (("property", "og:image"), ("name", "twitter:image")):
+                assert any(tag == "meta" and a.get(attr) == key and
+                           a.get("content") == f"https://{HOST}/assets/social-card-launch.jpg"
+                           for tag, a in page.nodes), (name, key, "wrong preview image")
         urls = []
         for tag, attrs in page.nodes:
             if "href" in attrs:

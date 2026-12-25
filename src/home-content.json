@@ -1,8 +1,8 @@
 {
   "ro": {
     "locale": "ro_RO",
-    "title": "AutoContract — Contracte auto, de la acte la PDF",
-    "description": "AutoContract pentru Android. Contracte auto ITL 054 și internaționale, OCR local, ghid gratuit de înmatriculare și mementouri pentru RCA, ITP și rovinietă.",
+    "title": "AutoContract – Contracte auto pentru Android | Google Play",
+    "description": "Descarcă AutoContract din Google Play. Pregătești contracte auto pentru România și alte 11 țări. Vezi gratuit contractul înainte să plătești pentru PDF-ul final.",
     "skip": "Sari la conținut",
     "homeLabel": "AutoContract — Acasă",
     "navLabel": "Navigare principală",
@@ -26,22 +26,22 @@
         "Întrebări"
       ]
     ],
-    "headerCta": "Testează aplicația",
+    "headerCta": "Google Play",
     "hero": {
       "eyebrow": "AUTOCONTRACT · ANDROID",
-      "status": "În testare închisă",
+      "status": "Disponibil acum pe Google Play",
       "headline": "Acte în ordine.",
       "accent": "Drum liber.",
-      "lead": "Citești actele pe telefon, verifici datele și pregătești contractul pentru România sau una dintre cele 11 țări. Cu un ghid gratuit pentru actele de înmatriculare și accesul potrivit fiecărei tranzacții.",
-      "primary": "Participă la testare",
-      "secondary": "Verificări și mementouri",
-      "access": "Instalarea necesită un cont Google autorizat și înscrierea în programul de testare.",
+      "lead": "Vinzi sau cumperi o mașină? Pregătești contractul pe telefon. Pentru România poți scana actele, iar pentru alte 11 țări ai modele de contract pe care le completezi manual.",
+      "primary": "Descarcă din Google Play",
+      "secondary": "Vezi prețurile",
+      "access": "Instalarea și previzualizarea sunt gratuite. PDF-ul final este disponibil contra cost prin Single, Personal sau Pro.",
       "sideLabel": "ROMÂNIA + 11 ȚĂRI",
       "sideTitle": "Un drum. Mai multe destinații.",
       "sideText": "Contracte românești și internaționale, în aceeași aplicație.",
-      "promoAlt": "AutoContract 1.23.9: ecranul Acasă, cu scanare, contracte și ghidul auto",
-      "promoLabel": "CAPTURĂ DIN VERSIUNEA 1.23.9",
-      "promoCaption": "Ecranul Acasă din versiunea de test AutoContract 1.23.9 (94). Arhiva și Google Drive necesită Pro; documentul final se deblochează separat.",
+      "promoAlt": "Ecranul Acasă din AutoContract cu scanarea actelor, ghidul auto și mementourile pentru RCA, ITP și rovinietă",
+      "promoLabel": "ECRANUL ACASĂ",
+      "promoCaption": "De aici poți începe un contract, consulta ghidul sau seta un memento.",
       "facts": [
         [
           "OCR local",
@@ -57,7 +57,7 @@
         ]
       ],
       "image": "/assets/promo-current.jpg",
-      "socialAlt": "AutoContract 1.23.0: ecranul Acasă și ghidul gratuit pentru acte auto",
+      "socialAlt": "AutoContract este acum disponibil pe Google Play",
       "bannerLine1": "Contractul auto,",
       "bannerLine2": "simplificat.",
       "bannerLead": "De la citirea actelor la un PDF pregătit pentru semnare.",
@@ -71,19 +71,19 @@
       "bannerPill1cx": "91",
       "bannerPill2cx": "212",
       "bannerPill3cx": "315",
-      "bannerScreen": "/assets/screens/94-home-ro.webp",
+      "bannerScreen": "/assets/screens/home-dec-ro.png",
       "bannerZoom": "Vezi captura la rezoluție completă"
     },
     "vehicleTools": {
       "title": "Cumperi o mașină?",
-      "intro": "Din Acasă, deschide „Cumperi o mașină?” ca să găsești verificările, asistentul și mementourile. Poți deschide „RCA, ITP și rovinietă” și direct din Acasă.",
+      "intro": "În „Cumperi o mașină?” găsești verificările și asistentul tranzacției. Ai deja mașina? Deschide „RCA, ITP și rovinietă” direct de pe ecranul Acasă.",
       "checksTitle": "Verifică vehiculul",
       "checks": "Compari VIN-ul cu actele și parcurgi lista de verificări înainte de cumpărare. Consulți RCA în AIDA și ITP sau Auto-Pass în portalurile RAR. Marchezi în aplicație ce ai verificat.",
       "journeyTitle": "Asistentul tranzacției auto",
       "journey": "Alegi dacă vei cumpăra sau vinde și urmărești pașii potriviți situației tale. Deschizi fluxul de contract sau lista de acte din ghid, adaugi programări și marchezi manual progresul.",
       "remindersTitle": "RCA, ITP și rovinietă",
       "reminders": "Notezi pe telefon datele de expirare pentru fiecare vehicul și poți seta notificări cu 30 sau 7 zile înainte, cu o zi înainte ori în ziua expirării. Pentru verificarea rovinietei, deschizi portalul CNAIR.",
-      "availability": "Funcțiile sunt gratuite începând cu AutoContract 1.23.7. Instalează actualizarea când apare în Google Play pentru contul tău de tester."
+      "availability": "Poți folosi gratuit asistentul și mementourile, chiar dacă nu cumperi un contract."
     },
     "appointments": {
       "eyebrow": "GHID GRATUIT DE ÎNMATRICULARE",
@@ -95,28 +95,28 @@
       "reminder": "Notezi programarea pe telefon, atașezi o poză sau un PDF de până la 20 MB și poți activa o notificare cu o zi înainte.",
       "feesTitle": "Plătește taxele online",
       "fees": "Deschizi portalurile oficiale DGPCI și Ghișeul.ro pentru taxele de certificat de înmatriculare, autorizație provizorie și plăcuțe.",
-      "availability": "Funcția este inclusă în AutoContract 1.23.6 (91). Instalează actualizarea când apare în Google Play pentru contul tău de tester Alpha."
+      "availability": "Ghidul este gratuit. Faci programările și plătești taxele pe site-urile instituțiilor, unde poți verifica și cerințele actuale."
     },
     "workflow": {
-      "eyebrow": "DE LA PRIMA FOTOGRAFIE LA ULTIMA VERIFICARE",
-      "headline": "Un flux clar.",
-      "accent": "Tu păstrezi controlul.",
-      "intro": "Începi gratuit, verifici informațiile și alegi o licență când ai nevoie de documentul final fără watermark.",
+      "eyebrow": "CUM FUNCȚIONEAZĂ",
+      "headline": "De la acte",
+      "accent": "la contract.",
+      "intro": "La un contract pentru România, poți combina scanarea actelor cu introducerea manuală a datelor.",
       "steps": [
         [
           "01",
-          "Scanezi sau completezi manual",
-          "Poți fotografia actele, importa imagini și PDF-uri sau introduce datele manual. Pentru o carte de identitate cu date pe verso, selectează ambele fotografii împreună."
+          "Adaugi actele",
+          "Alegi „Fotografiază documentul”, „Încarcă imagini” sau „Încarcă PDF”. Pentru o carte de identitate poți alege împreună fotografiile celor două fețe."
         ],
         [
           "02",
           "Verifici datele",
-          "Compari valoarea cu fragmentul din act și lupa, apoi aplici. Câmpurile de verificat sunt aduse în vedere; CNP-ul și VIN-ul se confirmă manual."
+          "Compari datele citite cu fragmentul din act, corectezi ce este nevoie și confirmi manual CNP-ul și seria de șasiu (VIN)."
         ],
         [
           "03",
-          "Vezi previzualizarea",
-          "Completezi detaliile tranzacției și verifici PDF-ul. În modul gratuit, previzualizarea are watermark roșu."
+          "Verifici contractul",
+          "Completezi prețul, data și localitatea, apoi verifici gratuit previzualizarea PDF cu marcajul SPECIMEN."
         ],
         [
           "04",
@@ -133,7 +133,7 @@
       "intro": "Alegi fluxul potrivit tranzacției tale: citirea actelor pentru contractul românesc sau completarea manuală pentru un contract internațional.",
       "romanianLabel": "CONTRACT ROMÂNIA",
       "romanianTitle": "Actele tale, în formularul ITL 054.",
-      "romanianText": "Pregătești contractul românesc ITL 054 pentru un cumpărător persoană fizică sau, din versiunea 1.23.13, persoană juridică.",
+      "romanianText": "Completezi formularul românesc ITL 054 pentru un cumpărător persoană fizică sau juridică.",
       "romanianItems": [
         "OCR local pentru CI, CIV și certificat de înmatriculare",
         "Import simultan față/verso și verificare cu fragment din act",
@@ -200,22 +200,22 @@
       "note": "Modelele internaționale sunt documente private, nu formulare oficiale certificate. Cerințele de folosire pot diferi de la o țară sau instituție la alta; acceptarea de către autorități nu este garantată."
     },
     "screens": {
-      "eyebrow": "DIN APLICAȚIA ACTUALĂ",
-      "headline": "Mai puține presupuneri.",
-      "accent": "Mai mult de văzut.",
-      "intro": "Ecrane reale capturate în emulator. Acasă, scanarea, ghidul și setările sunt din versiunea de test 1.23.9 (94). Capturile formularelor sunt din 1.23.0 și folosesc câmpuri goale sau date fictive.",
+      "eyebrow": "ÎN APLICAȚIE",
+      "headline": "Cum arată",
+      "accent": "AutoContract",
+      "intro": "Meniul de scanare este din versiunea 1.23.26. Celelalte capturi arată versiuni anterioare, cu formulare goale sau date fictive.",
       "items": [
         [
-          "94-home-ro.webp",
-          "Acasă, totul la îndemână",
-          "Contract România, internațional, ghid și acces rapid.",
-          "Ecran Acasă AutoContract 1.23.9, în modul Trial"
+          "home-dec-ro.png",
+          "Ecranul Acasă",
+          "Începi un contract sau deschizi ghidul și mementourile.",
+          "AutoContract în modul de previzualizare gratuită"
         ],
         [
-          "94-ocr-ro.webp",
-          "Actele, pas cu pas",
-          "Fotografiezi ori imporți; verifici separat fiecare parte.",
-          "Ghidul OCR AutoContract pentru actele vânzătorului"
+          "111-ocr-ro.png",
+          "Adaugi actul vânzătorului",
+          "Alegi camera, imaginile din telefon sau un fișier PDF.",
+          "Meniul cu butoane separate pentru cameră, imagini și PDF"
         ],
         [
           "03-international-ro.png",
@@ -237,8 +237,8 @@
         ],
         [
           "94-settings-ro.webp",
-          "Personalizezi interfața",
-          "Limbă, aspect, confidențialitate și licențe, într-un singur loc.",
+          "Setările aplicației",
+          "Alegi limba și consulți opțiunile de confidențialitate și licențele.",
           "Setările AutoContract în limba română"
         ]
       ],
@@ -258,7 +258,7 @@
         "items": [
           "OCR local și completare manuală",
           "Contracte românești și internaționale",
-          "Previzualizare PDF cu watermark roșu"
+          "Previzualizare PDF cu marcajul SPECIMEN"
         ],
         "limit": "Exportul PDF-ului final necesită Single, Personal sau Pro.",
         "cta": "Începe în aplicație"
@@ -275,7 +275,7 @@
           "Salvare, printare și distribuire",
           "Licență pentru utilizare necomercială"
         ],
-        "limit": "PDF-urile finalizate se pot redeschide din „Contractele mele” începând cu versiunea 1.23.13. Arhiva, datele reutilizabile și Google Drive sunt funcții Pro.",
+        "limit": "Redeschizi PDF-urile finalizate din „Contractele mele”. Arhiva, datele reutilizabile și Google Drive sunt funcții Pro.",
         "cta": "Alege Personal în aplicație"
       },
       "pro": {
@@ -328,7 +328,7 @@
         [
           "02",
           "PDF-uri finalizate, păstrate local",
-          "Din versiunea 1.23.13, „Contractele mele” afișează PDF-urile locale finalizate cu Personal și Single. PDF-urile exportate separat rămân la destinația aleasă."
+          "În „Contractele mele” găsești PDF-urile finalizate cu Personal și Single, păstrate local în aplicație. Copiile exportate separat rămân la destinația aleasă."
         ],
         [
           "03",
@@ -343,12 +343,12 @@
       "headline": "Întrebări, înainte de primul contract.",
       "items": [
         [
-          "Pot instala AutoContract chiar acum?",
-          "Aplicația este în Closed Testing. Ai nevoie de un cont Google autorizat pentru testare și de înscrierea în program. Folosește același cont pentru înscriere și instalare. Dacă nu ai acces, contactează dezvoltatorul."
+          "Unde găsesc AutoContract?",
+          "Caută AutoContract de la Selberg în Google Play sau apasă „Descarcă din Google Play” pe această pagină. Magazinul îți arată dacă aplicația este disponibilă în țara ta și pe dispozitivul tău Android."
         ],
         [
           "Trebuie să îmi scriu numele sau să aleg un plan la pornire?",
-          "Din versiunea 1.23.20, alegi limba și ajungi direct la Acasă. Profilul pentru acorduri este opțional și îl poți completa în Setări. Datele vânzătorului și ale cumpărătorului se completează separat, în contract."
+          "Nu. Alegi limba și ajungi direct pe ecranul Acasă. Profilul pentru acorduri este opțional și îl poți completa în Setări. Datele vânzătorului și ale cumpărătorului se completează separat, în contract."
         ],
         [
           "Am nevoie de Google Drive ca să cumpăr un contract?",
@@ -376,7 +376,7 @@
         ],
         [
           "Pot face un contract ITL 054 cu o firmă drept cumpărător fără fotografii?",
-          "Da. Din versiunea 1.23.13, alege „Persoană juridică” la cumpărător și completează manual datele firmei și ale reprezentantului. Pozele sunt opționale. Pentru OCR poți folosi actul reprezentantului, iar în previzualizare alegi ce anexe intră în PDF."
+          "Da. Alege „Persoană juridică” la cumpărător și completează manual datele firmei și ale reprezentantului. Pozele sunt opționale. Pentru OCR poți folosi actul reprezentantului, iar în previzualizare alegi ce anexe intră în PDF."
         ],
         [
           "Trebuie să verific datele citite automat?",
@@ -407,11 +407,11 @@
     "download": {
       "eyebrow": "PREGĂTIT PENTRU URMĂTORUL CONTRACT?",
       "headline": "AutoContract, pe telefonul tău.",
-      "intro": "Aplicația se află în testare închisă. Înscrierea este disponibilă conturilor Google autorizate pentru programul de testare.",
-      "primary": "Înscriere în programul de testare",
-      "secondary": "Deschide pagina Google Play",
-      "note": "Folosește același cont Google autorizat în ambele pagini. Pagina din magazin poate să nu fie disponibilă pentru conturi neautorizate. AutoContract nu este prezentată ca lansare publică.",
-      "contactLabel": "Ai nevoie de acces sau de ajutor?",
+      "intro": "Instalează AutoContract pe Android și verifică gratuit cum va arăta contractul tău înainte de a cumpăra PDF-ul final.",
+      "primary": "Descarcă din Google Play",
+      "secondary": "Vezi prețurile",
+      "note": "Google Play îți arată compatibilitatea cu telefonul tău. Achizițiile se fac în aplicație, prin Google Play.",
+      "contactLabel": "Ai nevoie de ajutor?",
       "contact": "Contactează Selberg"
     },
     "footer": {
@@ -419,14 +419,14 @@
       "privacy": "Confidențialitate",
       "terms": "Termeni de utilizare",
       "contact": "Contact",
-      "version": "Capturi din versiunea de test 1.23.9 (94)",
+      "version": "AutoContract pentru Android",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Înapoi sus"
     },
     "new": {
-      "eyebrow": "NOUTĂȚI PENTRU TESTERII ALPHA",
-      "headline": "Alegi limba și poți începe.",
-      "intro": "În AutoContract 1.23.20 (105), după ce alegi limba, ajungi direct pe ecranul Acasă. Verifică în Google Play dacă actualizarea este disponibilă pentru contul tău de tester.",
+      "eyebrow": "LANSARE PE GOOGLE PLAY",
+      "headline": "Primii pași în AutoContract",
+      "intro": "Alegi limba română sau engleză și ajungi direct pe ecranul Acasă. De aici poți pregăti primul contract sau consulta ghidul de înmatriculare.",
       "items": [
         [
           "01",
@@ -435,13 +435,13 @@
         ],
         [
           "02",
-          "Ai deja Personal?",
-          "Am corectat blocajul de la pornire. Când licența este recunoscută, poți continua din Acasă fără să alegi din nou un plan."
+          "Acte din telefon",
+          "Ai deja fotografii sau un PDF cu mai multe pagini? Le poți importa direct în contractul românesc, fără să fotografiezi actele din nou."
         ],
         [
           "03",
-          "Google Drive la alegere",
-          "În Pro poți păstra arhiva doar pe telefon. Dacă alegi Drive și conectarea durează prea mult, o poți anula și relua mai târziu."
+          "Arhiva Pro",
+          "Poți păstra arhiva pe telefon sau poți conecta Google Drive în Pro pentru sincronizare."
         ],
         [
           "04",
@@ -463,8 +463,8 @@
   },
   "en": {
     "locale": "en_GB",
-    "title": "AutoContract — Vehicle sale contracts, from documents to PDF",
-    "description": "AutoContract for Android. Romanian ITL 054 and international vehicle agreements, on-device OCR, a free registration guide and RCA, ITP and road vignette reminders.",
+    "title": "AutoContract – Vehicle sale agreements for Android | Google Play",
+    "description": "Get AutoContract on Google Play. Prepare vehicle sale agreements for Romania and 11 other countries. Preview for free before paying for the final PDF.",
     "skip": "Skip to content",
     "homeLabel": "AutoContract — Home",
     "navLabel": "Main navigation",
@@ -488,22 +488,22 @@
         "Questions"
       ]
     ],
-    "headerCta": "Try the app",
+    "headerCta": "Google Play",
     "hero": {
       "eyebrow": "AUTOCONTRACT · ANDROID",
-      "status": "In closed testing",
+      "status": "Now available on Google Play",
       "headline": "Paperwork in order.",
       "accent": "The road ahead.",
-      "lead": "Read documents on your phone, review the details and prepare an agreement for Romania or one of 11 countries. With a free Romanian registration checklist and access that fits your needs.",
-      "primary": "Join the test programme",
-      "secondary": "Vehicle checks and reminders",
-      "access": "Installation requires an authorised Google account and enrolment in the testing programme.",
+      "lead": "Buying or selling a car? Prepare the agreement on your phone. Scan your documents for a Romanian sale or manually complete a template for one of 11 other countries.",
+      "primary": "Get it on Google Play",
+      "secondary": "See pricing",
+      "access": "Installation and previews are free. The final PDF requires a paid Single, Personal or Pro licence.",
       "sideLabel": "ROMANIA + 11 COUNTRIES",
       "sideTitle": "One journey. More destinations.",
       "sideText": "Romanian and international contracts, in the same app.",
-      "promoAlt": "AutoContract 1.23.9: Home screen with document scanning, contracts and vehicle paperwork guide",
-      "promoLabel": "SCREENSHOT FROM VERSION 1.23.9",
-      "promoCaption": "Home screen from test version AutoContract 1.23.9 (94). Archive and Google Drive require Pro; final documents require paid access.",
+      "promoAlt": "AutoContract Home with document scanning, contracts and the vehicle registration guide",
+      "promoLabel": "HOME SCREEN",
+      "promoCaption": "Start an agreement, check the guide or set a reminder. This screenshot shows version 1.23.9.",
       "facts": [
         [
           "On-device OCR",
@@ -519,7 +519,7 @@
         ]
       ],
       "image": "/assets/promo-current-en.jpg",
-      "socialAlt": "AutoContract 1.23.0: Home and the free vehicle registration checklist",
+      "socialAlt": "AutoContract is now available on Google Play",
       "bannerLine1": "Vehicle sale paperwork,",
       "bannerLine2": "simplified.",
       "bannerLead": "From reading documents to a PDF ready for signing.",
@@ -538,14 +538,14 @@
     },
     "vehicleTools": {
       "title": "Buying a vehicle?",
-      "intro": "From Home, open “Buying a vehicle?” to find checks, the transaction assistant and reminders. You can also open “RCA, ITP and road vignette” directly from Home.",
+      "intro": "Open “Buying a vehicle?” for checks and the transaction assistant. Already own a car? Open “RCA, ITP and road vignette” directly from Home.",
       "checksTitle": "Check the vehicle",
       "checks": "Compare the VIN with the documents and use the pre-purchase checklist. Check RCA insurance on AIDA and consult RAR for ITP and Auto-Pass. Mark the checks you have completed in the app.",
       "journeyTitle": "Vehicle transaction assistant",
       "journey": "Choose whether you are buying or selling and follow the steps that match your situation. Open the contract workflow or the relevant document checklist, add appointments and mark your progress manually.",
       "remindersTitle": "RCA, ITP and road vignette",
       "reminders": "Record expiry dates on your phone for each vehicle and set reminders 30 days, 7 days or 1 day ahead, or on the expiry date. Open the CNAIR portal to check a road vignette.",
-      "availability": "These features are free from AutoContract 1.23.7. Install the update when it appears in Google Play for your tester account."
+      "availability": "Use the transaction assistant and reminders for free, even if you never purchase an agreement."
     },
     "appointments": {
       "eyebrow": "FREE VEHICLE REGISTRATION GUIDE",
@@ -557,28 +557,28 @@
       "reminder": "Save the appointment on your phone, attach a photo or PDF up to 20 MB and turn on an optional reminder for the day before.",
       "feesTitle": "Pay fees online",
       "fees": "Open the official DGPCI and Ghișeul.ro portals to pay for registration certificates, temporary permits and plates.",
-      "availability": "This feature is included in AutoContract 1.23.6 (91). Install the update when it appears in Google Play for your Alpha tester account."
+      "availability": "The guide is free. Book appointments, pay fees and check current requirements on the official websites."
     },
     "workflow": {
-      "eyebrow": "FROM THE FIRST PHOTO TO THE FINAL CHECK",
-      "headline": "A clear process.",
-      "accent": "You stay in control.",
-      "intro": "Start for free, review the details and choose a plan when you need the final document without a watermark.",
+      "eyebrow": "HOW IT WORKS",
+      "headline": "From documents",
+      "accent": "to an agreement.",
+      "intro": "For a Romanian contract, you can scan documents and fill in missing details by hand.",
       "steps": [
         [
           "01",
-          "Scan or enter details manually",
-          "Photograph documents, import images and PDFs or type in the details. For an ID card with information on both sides, you can select the two photos together."
+          "Add your documents",
+          "Choose “Photograph document”, “Import images” or “Import PDF”. You can select photos of both sides of an ID card together."
         ],
         [
           "02",
           "Check the details",
-          "Compare each value with its document crop and magnifier, then apply it. Fields needing review are brought into view; CNP and VIN require manual confirmation."
+          "Compare the extracted information with the original document, correct any mistakes and confirm the personal identification number (CNP) and vehicle identification number (VIN)."
         ],
         [
           "03",
-          "Review the preview",
-          "Complete the transaction details and check the PDF. The free preview carries a red watermark."
+          "Preview the agreement",
+          "Enter the price, date and location. Review the PDF for free with a SPECIMEN watermark."
         ],
         [
           "04",
@@ -595,7 +595,7 @@
       "intro": "Choose the process that fits your transaction: document reading for a Romanian contract, or manual entry for an international contract.",
       "romanianLabel": "ROMANIAN CONTRACT",
       "romanianTitle": "Your details, in the ITL 054 form.",
-      "romanianText": "Prepare a Romanian ITL 054 agreement for an individual buyer or, starting with version 1.23.13, a company buyer.",
+      "romanianText": "Prepare a Romanian ITL 054 agreement for an individual or a company buyer.",
       "romanianItems": [
         "On-device OCR for identity and vehicle documents",
         "Import front/back together; compare results with the document crop",
@@ -662,10 +662,10 @@
       "note": "The international templates are private documents, not certified official forms. Requirements may differ by country and institution; acceptance by authorities is not guaranteed."
     },
     "screens": {
-      "eyebrow": "FROM THE CURRENT APP",
-      "headline": "Less guesswork.",
-      "accent": "More to see.",
-      "intro": "Real emulator screenshots. Home, scanning, the registration guide and settings are from test version 1.23.9 (94). The form screenshots are from 1.23.0 and use blank fields or fictional data.",
+      "eyebrow": "INSIDE THE APP",
+      "headline": "A look at",
+      "accent": "AutoContract",
+      "intro": "The document import menu is from version 1.23.26. The other screenshots show earlier versions with blank forms or fictional data.",
       "items": [
         [
           "94-home-en.webp",
@@ -674,10 +674,10 @@
           "AutoContract 1.23.9 Home screen in Trial mode"
         ],
         [
-          "94-ocr-ro.webp",
-          "Document entry, step by step",
-          "Capture or import documents, then review each party separately.",
-          "AutoContract guided OCR entry for seller documents"
+          "111-ocr-ro.png",
+          "Add the seller’s ID",
+          "Use the camera, photos on your phone or a PDF. The menu is shown in Romanian.",
+          "Separate camera, image and PDF buttons in the Romanian import menu"
         ],
         [
           "03-international-en.png",
@@ -699,8 +699,8 @@
         ],
         [
           "94-settings-en.webp",
-          "Make the interface yours",
-          "Language, appearance, privacy and access options in one place.",
+          "App settings",
+          "Choose a language and review privacy and licence options.",
           "AutoContract settings in English"
         ]
       ],
@@ -720,7 +720,7 @@
         "items": [
           "On-device OCR and manual entry",
           "Romanian and international contracts",
-          "PDF preview with a red watermark"
+          "PDF preview with a SPECIMEN watermark"
         ],
         "limit": "Final PDF export requires Single, Personal or Pro.",
         "cta": "Start in the app"
@@ -737,7 +737,7 @@
           "Saving, printing and sharing",
           "Licence for non-commercial use"
         ],
-        "limit": "Reopen completed PDFs from My Contracts starting with version 1.23.13. The archive, reusable records and Google Drive are Pro features.",
+        "limit": "Reopen completed PDFs from My Contracts. The archive, reusable records and Google Drive are Pro features.",
         "cta": "Choose Personal in the app"
       },
       "pro": {
@@ -790,7 +790,7 @@
         [
           "02",
           "Completed PDFs on your device",
-          "Starting with version 1.23.13, My Contracts lists completed Personal and Single PDFs stored in the app. Separately exported PDFs stay at the destination you chose."
+          "My Contracts lists completed Personal and Single PDFs stored in the app. Separately exported PDFs stay at the destination you chose."
         ],
         [
           "03",
@@ -805,12 +805,12 @@
       "headline": "Questions before your first contract.",
       "items": [
         [
-          "Can I install AutoContract now?",
-          "The app is in Closed Testing. You need a Google account authorised for testing and must join the programme. Use the same account for enrolment and installation. Contact the developer if you do not have access."
+          "Where can I get AutoContract?",
+          "Search Google Play for AutoContract by Selberg or select “Get it on Google Play” on this page. Google Play shows availability for your country and Android device."
         ],
         [
           "Do I need to enter my name or choose a plan at startup?",
-          "From version 1.23.20, choose your language to go straight to Home. You can fill in the optional profile for consent forms in Settings. Seller and buyer details are entered separately in the agreement."
+          "No. Choose your language to go straight to Home. You can fill in the optional profile for consent forms in Settings. Enter the seller’s and buyer’s details separately in the agreement."
         ],
         [
           "Do I need Google Drive to buy a contract?",
@@ -838,7 +838,7 @@
         ],
         [
           "Can I use a company buyer on ITL 054 without photos?",
-          "Yes. Starting with version 1.23.13, select Company for the buyer and enter the company and representative details manually. Photos are optional. You can use OCR on the representative’s ID and choose in preview which documents to attach."
+          "Yes. Select Company for the buyer and enter the company and representative details manually. Photos are optional. You can use OCR on the representative’s ID and choose in preview which documents to attach."
         ],
         [
           "Do I need to check automatically read details?",
@@ -869,11 +869,11 @@
     "download": {
       "eyebrow": "READY FOR YOUR NEXT CONTRACT?",
       "headline": "AutoContract, on your phone.",
-      "intro": "The app is in closed testing. Enrolment is available to Google accounts authorised for the testing programme.",
-      "primary": "Join the testing programme",
-      "secondary": "Open the Google Play page",
-      "note": "Use the same authorised Google account on both pages. The store page may be unavailable to unauthorised accounts. AutoContract is not presented as a public release.",
-      "contactLabel": "Need access or help?",
+      "intro": "Install AutoContract on Android and preview your agreement for free before you pay for the final PDF.",
+      "primary": "Get it on Google Play",
+      "secondary": "See pricing",
+      "note": "Google Play shows whether your device is compatible. In-app purchases go through Google Play.",
+      "contactLabel": "Need help?",
       "contact": "Contact Selberg"
     },
     "footer": {
@@ -881,14 +881,14 @@
       "privacy": "Privacy",
       "terms": "Terms of use",
       "contact": "Contact",
-      "version": "Includes screenshots from test version 1.23.9 (94)",
+      "version": "AutoContract for Android",
       "copyright": "© 2026 Selberg · AutoContract",
       "back": "Back to top"
     },
     "new": {
-      "eyebrow": "WHAT’S NEW FOR ALPHA TESTERS",
-      "headline": "Choose your language and get started.",
-      "intro": "In AutoContract 1.23.20 (105), choosing your language takes you straight to Home. Check Google Play to see if the update is available for your tester account.",
+      "eyebrow": "NOW ON GOOGLE PLAY",
+      "headline": "Getting started with AutoContract",
+      "intro": "Choose Romanian or English to go straight to Home. From there you can prepare your first agreement or open the registration guide.",
       "items": [
         [
           "01",
@@ -897,13 +897,13 @@
         ],
         [
           "02",
-          "Already have Personal?",
-          "We fixed a startup issue. Once your licence is recognised, you can continue from Home without having to choose a plan again."
+          "Documents on your phone",
+          "Already have photos or a multi-page PDF? Import them directly into your Romanian agreement without taking new photos."
         ],
         [
           "03",
-          "Google Drive is optional",
-          "With Pro, you can keep your archive on your phone. If you choose Drive and the connection takes too long, you can cancel and try again later."
+          "Pro archive",
+          "With Pro, keep your archive on your phone or connect Google Drive to sync it."
         ],
         [
           "04",

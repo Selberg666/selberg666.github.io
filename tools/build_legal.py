@@ -96,7 +96,7 @@ def render(kind, filename, lang, sections, updated_on, terms=None):
 <meta property="og:type" content="website"><meta property="og:site_name" content="AutoContract">
 <meta property="og:title" content="{title} — AutoContract"><meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}"><meta property="og:locale" content="{'ro_RO' if lang == 'ro' else 'en_GB'}">
-<meta property="og:image" content="{DOMAIN}/assets/social-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{DOMAIN}/assets/social-card-launch.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" type="image/png" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/favicon-180.png">
 <link rel="stylesheet" href="/assets/legal.css"><script defer src="/assets/legal-language.js"></script>
 </head><body>

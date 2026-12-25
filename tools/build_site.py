@@ -9,6 +9,7 @@ from string import Template
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://autocontract.myprintx.com"
+PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=ro.myprintx.autocontract"
 
 
 def e(value: object) -> str:
@@ -46,6 +47,7 @@ def render(lang: str, content: dict, template: Template) -> str:
     width, height = (1024, 500)  # Verified browser-rendered feature graphic dimensions.
     values.update({
         "lang": lang,
+        "play_store": PLAY_STORE_URL,
         "canonical": DOMAIN + ("/" if lang == "ro" else "/en/"),
         "home_path": "/" if lang == "ro" else "/en/",
         "privacy_path": prefix + "/confidentialitate.html",
